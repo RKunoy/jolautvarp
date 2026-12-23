@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fo">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Jólaútvarpið</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@600;800&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <svg id="lights" aria-hidden="true"></svg>
+      <h1>Ein gáva er fjald í hesum útvarpinum</h1>
+      <div class="set" id="set">
+        <div class="radio">
+          <div id="dial">
+            <svg id="ticks" aria-hidden="true"></svg>
+            <div id="needle"></div>
+            <input
+              id="tune"
+              type="range"
+              min="500"
+              max="2000"
+              value="520"
+              aria-label="Stilla útvarpið"
+              disabled
+            />
+          </div>
+          <div class="face">
+            <div id="screen" aria-live="polite">
+              <b id="name">Sløkt</b><span id="blurb">Tað hevur bíðað eftir tær.</span>
+            </div>
+            <div class="knobs">
+              <div id="knob" aria-hidden="true"></div>
+              <button id="power" type="button">Tendra</button>
+            </div>
+          </div>
+        </div>
+        <div class="shelf"></div>
+        <div class="slot" id="slot" hidden>
+          <!-- ==================== TICKET START: edit the printed text here ==================== -->
+          <article class="ticket" id="ticket" tabindex="-1">
+            <p class="script lead">Tú ert vøkur.</p>
+            <p>Og tú skalt síggja</p>
+            <h2>James Blunt</h2>
+            <p>Beinleiðis á palli, og í hægsta tónalagi.</p>
+            <dl>
+              <div>
+                <dt>Atgongd fyri tvey</dt>
+                <dd>Tú og eg</dd>
+              </div>
+              <!-- Fill these in and remove the comment marks to show them:
+              <div>
+                <dt>Dagur</dt>
+                <dd>DATE</dd>
+              </div>
+              <div>
+                <dt>Stað</dt>
+                <dd>VENUE</dd>
+              </div>
+              -->
+            </dl>
+            <p class="note">
+              Hetta er bert eitt minni. Tey røttu atgongumerkini hevur tann, sum smílist við síðuna av
+              tær.
+            </p>
+          </article>
+          <!-- ==================== TICKET END ==================== -->
+        </div>
+      </div>
+      <p id="hint">Skrúva ljóðið upp, og tendra síðani.</p>
+    </main>
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
