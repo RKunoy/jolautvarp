@@ -10,6 +10,8 @@
       href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@600;800&display=swap"
     />
     <link rel="stylesheet" href="css/style.css" />
+    <!-- Loads the ticket photo early, so it is ready when the ticket prints -->
+    <link rel="preload" as="image" href="images/ticket.jpg" />
   </head>
   <body>
     <main>
@@ -47,22 +49,20 @@
             <p class="script lead">Tú ert vøkur.</p>
             <p>Og tú skalt síggja</p>
             <h2>James Blunt</h2>
-            <p>Beinleiðis á palli, og í hægsta tónalagi.</p>
+            <p>Vit fara til Keypmannahavnar at hoyra hann syngja beinleiðis á palli!</p>
             <dl>
               <div>
                 <dt>Atgongd fyri tvey</dt>
                 <dd>Tú og eg</dd>
               </div>
-              <!-- Fill these in and remove the comment marks to show them:
               <div>
-                <dt>Dagur</dt>
-                <dd>DATE</dd>
+                <dt>Nær</dt>
+                <dd>Fríggjadagin 19. mars 2027</dd>
               </div>
               <div>
-                <dt>Stað</dt>
-                <dd>VENUE</dd>
+                <dt>Hvar</dt>
+                <dd>Royal Arena, Keypmannahavn</dd>
               </div>
-              -->
             </dl>
             <p class="note">
               Hetta er bert eitt minni. Tey røttu atgongumerkini hevur tann, sum smílist við síðuna av

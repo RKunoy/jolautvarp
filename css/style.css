@@ -265,8 +265,15 @@ h1 {
   padding: 0 8px 14px;
 }
 .ticket {
-  background: var(--cream);
-  color: var(--ink);
+  /* The photo, under a dark tint that keeps the text readable.
+     Lower --tint for a clearer photo. Without a photo the ticket is plain dark red. */
+  --tint: 60%;
+  --shade: rgb(50 16 25 / var(--tint));
+  background:
+    linear-gradient(var(--shade), var(--shade)),
+    #5a1a2b url('../images/ticket.jpg') center / cover no-repeat;
+  color: #fff6e3;
+  text-shadow: 0 1px 4px #000a;
   padding: 26px 22px 22px;
   text-align: center;
   animation: print 3s steps(22) both;
@@ -289,7 +296,7 @@ h1 {
     400 clamp(44px, 13vw, 68px)/1 Lobster,
     Georgia,
     serif;
-  color: #c01b35;
+  color: var(--glow);
   margin: 8px 0 10px;
 }
 .ticket dl {

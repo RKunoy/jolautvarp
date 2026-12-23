@@ -7,6 +7,7 @@ A static page with no build step and no dependencies. Open `index.html` to try i
 | What                          | Where                                                 |
 | ----------------------------- | ----------------------------------------------------- |
 | Printed ticket                | `index.html`, between `TICKET START` and `TICKET END` |
+| Ticket background photo       | Add or replace `images/ticket.jpg`                    |
 | Sound at the gift station     | Replace `audio/gift.mp3`, keeping the file name       |
 | Where the sound starts        | `audioStart` in `js/config.js`, in seconds            |
 | Stations, hints and buttons   | `js/config.js`                                        |
