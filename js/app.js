@@ -244,9 +244,13 @@
   function drawTicks() {
     const width = $('ticks').clientWidth;
     let out = '';
-    for (let v = MIN; v <= MAX; v += 50) {
+    // The last label marks the hidden station instead of the end of the scale.
+    const labels = [500, 1000, 1500, GIFT.at];
+    const marks = new Set(labels);
+    for (let v = MIN; v <= MAX; v += 50) marks.add(v);
+    for (const v of marks) {
       const x = width * (0.04 + (0.92 * (v - MIN)) / (MAX - MIN)),
-        major = v % 500 === 0;
+        major = labels.includes(v);
       out += `<path d="M${x} 96V${major ? 62 : 76}" stroke="currentColor" stroke-width="${major ? 3 : 1.5}"/>`;
       if (major) out += `<text x="${Math.min(width - 20, Math.max(18, x))}" y="50">${v}</text>`;
     }
